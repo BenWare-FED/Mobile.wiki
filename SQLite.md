@@ -8,14 +8,16 @@ SQLite commands
 
 **SELECT**: chose the column you want to see, type the column name exactly as it is in the table. * pulls all the columns
 
-   **count**: keyword that can work with select. works as SELECT count(column name)
+* **count**: keyword that can work with select. works as SELECT count(column name)
 
 **FROM**: select the table you want to look through.
 
 **WHERE**: used to set a condition. Should be tabbed below the main line. Can use python math symbols such as !=. Null needs to be specified or null will never appear.
 
-   **LIKE**: Can be used with WHERE to find items. Use % to say anything can go before or after that point. _ means that should be one character either before or after depending on where the underscore is placed. Each underscore acts as a place holder. ex WHERE code LIKE "MT-%"
+* **LIKE**: Can be used with WHERE to find items. Use % to say anything can go before or after that point. _ means that should be one character either before or after depending on where the underscore is placed. Each underscore acts as a place holder. ex WHERE code LIKE "MT-%". LIKE is not case sensitive so it can help you find things if capitalization varies across inputs.
 
 **ORDER by**: orders your results based off of given column
 
 **GROUP BY**: groups the results by the given column
+
+**LEFT JOIN**: Used to combined the information from two tables. use by typing LEFT JOIN [table name]. Next line type ON [column that correlate table 1=column that correlates in table 2]. The syntax for the ON command is TableName.ColumnName. WHERE command can also be used after ON command. Do it on the next line and indented and syntax is WHERE TABLENAME.COLUMNNAME = "whatever you are looking for".
