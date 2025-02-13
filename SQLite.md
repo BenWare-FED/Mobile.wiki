@@ -21,3 +21,8 @@ SQLite commands
 **GROUP BY**: groups the results by the given column
 
 **LEFT JOIN**: Used to combined the information from two tables. use by typing LEFT JOIN [table name]. Next line type ON [column that correlate table 1=column that correlates in table 2]. The syntax for the ON command is TableName.ColumnName. WHERE command can also be used after ON command. Do it on the next line and indented and syntax is WHERE TABLENAME.COLUMNNAME = "whatever you are looking for".
+
+
+## Journaling
+
+When a change is made it is written to the RAM and then it is written to the disk. Journaling creates temporary files (sqlite files will be name.ab-[3 letters] that hold the changes made in the event that the os shuts down before ram to disk transfer is made.
