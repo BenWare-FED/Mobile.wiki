@@ -1,0 +1,1 @@
+All third party apps run in a sandbox
